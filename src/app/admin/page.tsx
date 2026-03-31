@@ -3,17 +3,17 @@
 import { GlassCard } from "@/components/ui/GlassCard";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { Users, Activity, IndianRupee, AlertCircle } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from "recharts";
 import { mockMonthlyRevenue, mockAttendance } from "@/lib/seed-data";
 import { formatINR } from "@/lib/utils";
 
-const containerVariants = {
+const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: { opacity: 1, transition: { staggerChildren: 0.1 } },
 };
 
-const itemVariants = {
+const itemVariants: Variants = {
   hidden: { opacity: 0, y: 20 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
 };
@@ -101,7 +101,7 @@ export default function AdminDashboard() {
                 <YAxis stroke="rgba(255,255,255,0.4)" fontSize={12} tickLine={false} axisLine={false} tickFormatter={(val) => `₹${val/1000}k`} />
                 <Tooltip
                   contentStyle={{ backgroundColor: "rgba(0,0,0,0.8)", backdropFilter: "blur(10px)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "12px", color: "white" }}
-                  formatter={(value: number) => [formatINR(value), "Revenue"]}
+                  formatter={(value: any) => [formatINR(value), "Revenue"]}
                 />
                 <Area type="monotone" dataKey="revenue" stroke="#00F2FE" strokeWidth={3} fillOpacity={1} fill="url(#colorRevenue)" />
               </AreaChart>

@@ -40,7 +40,7 @@ export function MacroRings({ protein, carbs, fat, tProtein, tCarbs, tFat, calori
     
     return (
       <div className="flex flex-col items-center relative group">
-        <svg w="100" h="100" viewBox="0 0 100 100" className="w-20 h-20 origin-center -rotate-90">
+        <svg width="100" height="100" viewBox="0 0 100 100" className="w-20 h-20 origin-center -rotate-90">
           <circle r={radius} cx="50" cy="50" fill="transparent" stroke="rgba(255,255,255,0.1)" strokeWidth="8" />
           <motion.circle 
             r={radius} cx="50" cy="50" 
