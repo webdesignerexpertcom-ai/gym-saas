@@ -25,7 +25,7 @@ export function AnimatedCounter({
     duration: duration * 1000,
   });
   
-  const displayValue = useTransform(springValue, (current) => 
+  const displayValue = useTransform(springValue, (current: number) => 
     Math.round(current).toLocaleString("en-US")
   );
 
